@@ -17,7 +17,16 @@ TODO
 TODO
 
 ## Image Post
-TODO
+Endpoint: `api/authors/<author_id>/posts/<post_id>/image`
+### GET
+#### `200 Success` 
+The response contains the image attached to the given post.
+#### `404 Not Found`
+```JSON
+{
+  'detail': 'Post Image Does Not Exist'
+}
+```
 
 ## Comments
 TODO
