@@ -2,24 +2,24 @@
 
 - URL: 
 
-# Team Members
+## Team Members
 - Dillon Allan
 - Jun Li
 - Hang Ngo
 - Nguyen Vu
 - Susan Trang
 
-# Installation and Tools
+## Installation and Tools
 - Installation guide
 - Tools used
 
-# [Credentials] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Credentials)
+## [Credentials](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Credentials)
 
-# [API Documentation] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Webservice-API-Documentation)
+## [API Documentation](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Webservice-API-Documentation)
 
-# [AJAX Usage] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/AJAX-Documentation)
+## [AJAX Usage](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/AJAX-Documentation)
 
-# Project Attributions
+## Project Attributions
 - Media attributions
 - References
 
