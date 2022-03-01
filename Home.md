@@ -13,11 +13,11 @@
 - Installation guide
 - Tools used
 
-# Credentials 
+# [Credentials] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Credentials)
 
-# API Documentation
+# [API Documentation] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Webservice-API-Documentation)
 
-# AJAX Usage
+# [AJAX Usage] (https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/AJAX-Documentation)
 
 # Project Attributions
 - Media attributions
