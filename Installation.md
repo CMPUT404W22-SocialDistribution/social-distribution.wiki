@@ -24,6 +24,8 @@
 
 ### Run Django unit tests
 
+**Note:** Errors of the form `ValueError: Missing staticfiles manifest entry ...` may occur for tests that rely on storage classes. Run `python manage.py collectstatic` to resolve these errors during future test runs.
+
   `python manage.py test`
 
 ### Run local server
