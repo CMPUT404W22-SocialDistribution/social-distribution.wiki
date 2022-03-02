@@ -9,9 +9,11 @@
 - Nguyen Vu
 - Susan Trang
 
+## End User Manual
+
 ## Installation and Tools
-- Installation guide
-- Tools used
+- [Installation guide](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Installation)
+- [Tools used](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Tools-Used)
 
 ## [Credentials](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Credentials)
 
@@ -20,8 +22,8 @@
 ## [AJAX Usage](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/AJAX-Documentation)
 
 ## Project Attributions
-- Media attributions
-- References
+- [Media attributions](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Media-Attributions)
+- [References](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/References)
 
 
 
