@@ -203,7 +203,7 @@ The response contains the image attached to the given post.
 #### `404 Not Found`
 ```JSON
 {
-  'detail': 'Post Image Does Not Exist'
+  "detail": "Post Image Does Not Exist"
 }
 ```
 
