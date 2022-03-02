@@ -1,6 +1,6 @@
 # Welcome to the social-distribution wiki!
 
-- URL: 
+- URL: https://squawker-cmput404.herokuapp.com/
 
 ## Team Members
 - Dillon Allan
