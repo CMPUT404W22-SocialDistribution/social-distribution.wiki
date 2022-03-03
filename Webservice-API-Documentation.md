@@ -8,7 +8,55 @@ TODO
 TODO
 
 ## Friends
-TODO
+Endpoint: `api/authors/{AUTHOR_ID}/friends`
+### GET api/authors/0e15422b/friends
+#### `200 Success`
+##### Example response
+```
+{
+    "type": "friends",
+    "followers": [
+        {
+            "type": "author",
+            "id": "2a07b1eb",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "user2",
+            "url": "http://127.0.0.1:8000/authors/2a07b1eb",
+            "github": "",
+            "profileImage": "1.svg",
+            "birthday": null,
+            "email": null,
+            "about": null
+        },
+        {
+            "type": "author",
+            "id": "3899cd65",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "displayname",
+            "url": "http://127.0.0.1:8000/authors/3899cd65",
+            "github": "hellosusan",
+            "profileImage": "2.svg",
+            "birthday": null,
+            "email": null,
+            "about": ""
+        }
+    ],
+    "followings": [
+        {
+            "type": "author",
+            "id": "2a07b1eb",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "user2",
+            "url": "http://127.0.0.1:8000/authors/2a07b1eb",
+            "github": "",
+            "profileImage": "1.svg",
+            "birthday": null,
+            "email": null,
+            "about": null
+        }
+    ]
+}
+```
 
 ## Friend Request
 TODO
