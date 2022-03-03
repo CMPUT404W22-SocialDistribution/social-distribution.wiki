@@ -74,22 +74,60 @@ Endpoint: `api/friendrequests`
     "type": "follows",
     "items": [
         {
-            "id": 1,
-            "type": "follow",
-            "actor": "2a07b1eb",
-            "object": "3899cd65"
-        },
-        {
-            "id": 2,
-            "type": "follow",
-            "actor": "0e15422b",
-            "object": "2a07b1eb"
-        },
-        {
             "id": 3,
             "type": "follow",
-            "actor": "0e15422b",
-            "object": "3899cd65"
+            "actor": {
+                "type": "author",
+                "id": "2a07b1eb",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "user2",
+                "url": "http://127.0.0.1:8000/authors/2a07b1eb",
+                "github": "",
+                "profileImage": "1.svg",
+                "birthday": null,
+                "email": null,
+                "about": null
+            },
+            "object": {
+                "type": "author",
+                "id": "3899cd65",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "displayname",
+                "url": "http://127.0.0.1:8000/authors/3899cd65",
+                "github": "hellosusan",
+                "profileImage": "2.svg",
+                "birthday": null,
+                "email": null,
+                "about": ""
+            }
+        },
+        {
+            "id": 4,
+            "type": "follow",
+            "actor": {
+                "type": "author",
+                "id": "0e15422b",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "user1",
+                "url": "http://127.0.0.1:8000/authors/0e15422b",
+                "github": "",
+                "profileImage": "3.svg",
+                "birthday": null,
+                "email": null,
+                "about": null
+            },
+            "object": {
+                "type": "author",
+                "id": "2a07b1eb",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "user2",
+                "url": "http://127.0.0.1:8000/authors/2a07b1eb",
+                "github": "",
+                "profileImage": "1.svg",
+                "birthday": null,
+                "email": null,
+                "about": null
+            }
         }
     ]
 }
