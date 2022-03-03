@@ -11,6 +11,9 @@
 
 ## End User Manual
 
+## Storyboard
+![Storyboard](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/blob/main/docs/Squakwer%20Storyboard.pdf)
+
 ## Installation and Tools
 - [Installation guide](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Installation)
 - [Tools used](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/wiki/Tools-Used)
