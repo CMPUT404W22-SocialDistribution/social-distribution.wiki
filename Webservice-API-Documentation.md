@@ -74,7 +74,7 @@ Endpoint: `api/friendrequests`
     "type": "follows",
     "items": [
         {
-            "id": 3,
+            "id": 1,
             "type": "follow",
             "actor": {
                 "type": "author",
@@ -102,7 +102,7 @@ Endpoint: `api/friendrequests`
             }
         },
         {
-            "id": 4,
+            "id": 2,
             "type": "follow",
             "actor": {
                 "type": "author",
@@ -131,6 +131,49 @@ Endpoint: `api/friendrequests`
         }
     ]
 }
+
+### POST api/friendrequests
+##### Example request
+```
+{
+    "actor": "2a07b1eb",
+    "object": "0e15422b"
+}
+```
+
+#### `200 Success`
+##### Example response
+```
+{
+    "id": 3,
+    "type": "follow",
+    "actor": {
+        "type": "author",
+        "id": "2a07b1eb",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "user2",
+        "url": "http://127.0.0.1:8000/authors/2a07b1eb",
+        "github": "",
+        "profileImage": "1.svg",
+        "birthday": null,
+        "email": null,
+        "about": null
+    },
+    "object": {
+        "type": "author",
+        "id": "0e15422b",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "user1",
+        "url": "http://127.0.0.1:8000/authors/0e15422b",
+        "github": "",
+        "profileImage": "3.svg",
+        "birthday": null,
+        "email": null,
+        "about": null
+    }
+}
+```
+
 ```
 ## Post
 Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
