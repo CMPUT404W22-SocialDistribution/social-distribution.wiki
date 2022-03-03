@@ -88,5 +88,50 @@ function fetchPosts() {
   ```
 - Method: GET
 
+## Adding a new comment to post that is visible to me, live update on both backend and frontend
+`authors/<author_id>/posts/<post_id>/comments` to add a new comment to a visible post
+```
+$(document).ready(function ClickOnComment(){
+            $(".save-comment").off('click').on('click', function(){
+                var _postid=$(this).data('answer')
+                var _comment=$(".comment-text-postID".replace("postID", _postid)).val();
+                
+                // AJX
+                $.ajax({
+                    url:"/authors/{{user.author.id}}/posts/postid/comments".replace("postid", _postid),
+                    type: "post",
+                    data:{
+                        comment:_comment,
+                        post:_postid,
+                        csrfmiddlewaretoken:"{{csrf_token}}"
+                    },
+                    dataType: 'json',
+                    
+                    success:function(res){
+                        if(res.bool==true){
+                            $(".comment-text-postID".replace("postID", _postid)).val('')
 
-
+                            // Added new comment
+                            var _url = "{% url 'author_manager:profile' user.author.id%}";
+                            var _html=' <div class=" justify-content-center py-2">\
+                                                <div class="pb-2 px-2 mx-2" \
+                                                style="background-color: #00000008; box-shadow: 5px 5px 2px #cccccc;" \
+                                                >  <span class="card-text"> '+_comment+'</span> \
+                                                    <div class="d-flex justify-content-between py-1 pt-2" style="font-size: 13px";> \
+                                                        <span ><a href='+_url+'> \
+                                                        {{request.user.author}}</a></span> \
+                                                        <span>'+Timestamp(res.published)+'</span> \
+                                                    </div> \
+                                                </div> \
+                                        </div> \
+                                        ';
+                            
+                            $(".comment-wrapper-postID".replace("postID", _postid)).prepend(_html);
+                        }
+                        $(".save-comment").removeClass('disabled');
+                    }
+                })
+            }) 
+        })
+```
+- Method: POST
