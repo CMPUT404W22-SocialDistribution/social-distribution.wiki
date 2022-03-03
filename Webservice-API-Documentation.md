@@ -2,10 +2,108 @@
 Squawker provides a number of RESTful APIs for different objects across the website.
 
 ## Authors
-TODO
+Endpoint: `api/authors`
+### GET api/authors
+#### `200 Success`
+##### Example response
+```
+{
+    "type": "authors",
+    "items": [
+        {
+            "type": "author",
+            "id": "a3f196c9",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "display-user",
+            "url": "http://127.0.0.1:8000/authors/a3f196c9",
+            "github": "",
+            "profileImage": "3.svg",
+            "birthday": null,
+            "email": null,
+            "about": null
+        },
+        {
+            "type": "author",
+            "id": "f499c39e",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "ngocthao",
+            "url": "http://127.0.0.1:8000/authors/f499c39e",
+            "github": "hellosusan",
+            "profileImage": "3.svg",
+            "birthday": null,
+            "email": null,
+            "about": null
+        },
+    ]
+}
+```
 
 ## Author
-TODO
+Endpoint: `api/authors/{AUTHOR_ID}/`
+### GET api/authors/d76fdde8/
+#### `200 Success`
+##### Example response
+```
+{
+    "type": "author",
+    "id": "d76fdde8",
+    "host": "http://127.0.0.1:8000/",
+    "displayName": "Jun",
+    "url": "http://127.0.0.1:8000/authors/d76fdde8",
+    "github": "HolaClubSandwich",
+    "profileImage": "0.svg",
+    "birthday": null,
+    "email": "junyan4@ualberta.ca",
+    "about": "Hi"
+}
+```
+
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
+### POST api/authors/d76fdde8/
+##### Example request
+```
+{
+    "displayName": "HolaClub",
+    "github": "HolaClub"
+}
+```
+#### `200 Success`
+##### Example response
+```
+{
+    "type": "author",
+    "id": "d76fdde8",
+    "host": "http://127.0.0.1:8000/",
+    "displayName": "HolaClub",
+    "url": "http://127.0.0.1:8000/authors/d76fdde8",
+    "github": "HolaClub",
+    "profileImage": "0.svg",
+    "birthday": null,
+    "email": "junyan4@ualberta.ca",
+    "about": "Hi"
+}
+```
+#### `400 BAD REQUEST`
+##### Example response
+```
+{
+    "detail": "JSON parse error - Expecting ':' delimiter: line 2 column 1 (char 4)"
+}
+```
+
+#### `401 Unauthorized`
+##### Example response
+```
+{
+    "detail": "Current user is not authorized to do this operation"
+}
+```
+
 
 ## Friends
 Endpoint: `api/authors/{AUTHOR_ID}/friends`
@@ -369,7 +467,95 @@ The response contains the image attached to the given post.
 ```
 
 ## Comments
-TODO
+
+Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
+### GET api/authors/d76fdde8/posts/c69f85a7/comments
+#### `200 Success` 
+```
+{
+    "type": "comments",
+    "size": 7,
+    "post": "c69f85a7",
+    "comments": [
+        {
+            "type": "comment",
+            "author": {
+                "id": "996feb58",
+                "type": "author",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "Dillon",
+                "github": "dlallan",
+                "profileImage": "4.svg",
+                "url": "http://127.0.0.1:8000/authors/996feb58"
+            },
+            "author_displayName": "Dillon",
+            "comment": "scary meme 😬",
+            "contentType": "text/plain",
+            "published": "2022-03-02T18:51:11.709545-07:00",
+            "id": "5987ee96"
+        },
+        {
+            "type": "comment",
+            "author": {
+                "id": "9c08d862",
+                "type": "author",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "hhaa",
+                "github": "dsfadfsfsd",
+                "profileImage": "1.svg",
+                "url": "http://127.0.0.1:8000/authors/9c08d862"
+            },
+            "comment": "hello",
+            "contentType": "text/plain",
+            "published": "2022-03-03T01:30:12.336292-07:00",
+            "id": "dfaaf03d"
+        },
+    ]
+}
+```
+
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
+### POST api/authors/d76fdde8/posts/c69f85a7/comments
+##### Example request
+```
+{
+    "comment": "Hello, this is new comment"
+}
+```
+
+#### `200 Success` 
+```
+{
+    "type": "comment",
+    "author": {
+        "id": "9c08d862",
+        "type": "author",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "hhaa",
+        "github": "dsfadfsfsd",
+        "profileImage": "1.svg",
+        "url": "http://127.0.0.1:8000/authors/9c08d862"
+    },
+    "author_displayName": "hhaa",
+    "comment": "Hello, this is new comment",
+    "contentType": "text/plain",
+    "published": "2022-03-03T12:00:10.215485-07:00",
+    "id": "d0f36196"
+}
+
+```
+
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
 
 ## Likes
 TODO
