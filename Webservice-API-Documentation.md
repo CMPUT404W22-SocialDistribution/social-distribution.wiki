@@ -65,7 +65,33 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
 ```
 
 ## Friend Request
-TODO
+Endpoint: `api/friendrequests`
+### GET api/friendrequests
+#### `200 Success`
+##### Example response
+{
+    "type": "follows",
+    "items": [
+        {
+            "id": 1,
+            "type": "follow",
+            "actor": "2a07b1eb",
+            "object": "3899cd65"
+        },
+        {
+            "id": 2,
+            "type": "follow",
+            "actor": "0e15422b",
+            "object": "2a07b1eb"
+        },
+        {
+            "id": 3,
+            "type": "follow",
+            "actor": "0e15422b",
+            "object": "3899cd65"
+        }
+    ]
+}
 
 ## Post
 Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
