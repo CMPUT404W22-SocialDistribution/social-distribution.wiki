@@ -131,8 +131,8 @@ Endpoint: `api/friendrequests`
         }
     ]
 }
-
 ```
+
 ### POST api/friendrequests
 ##### Example request
 ```
@@ -141,7 +141,6 @@ Endpoint: `api/friendrequests`
     "object": "0e15422b"
 }
 ```
-
 #### `200 Success`
 ##### Example response
 ```
