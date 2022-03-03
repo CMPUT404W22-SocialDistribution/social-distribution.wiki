@@ -174,7 +174,6 @@ Endpoint: `api/friendrequests`
 }
 ```
 
-```
 ## Post
 Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
 ### GET /authors/023abc45/posts/086abc57
