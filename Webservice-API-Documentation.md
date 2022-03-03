@@ -57,6 +57,12 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
     ]
 }
 ```
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
 
 ## Friend Request
 TODO
