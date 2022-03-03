@@ -64,11 +64,12 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
 }
 ```
 
-## Friend Request
+## Friend Requests
 Endpoint: `api/friendrequests`
 ### GET api/friendrequests
 #### `200 Success`
 ##### Example response
+```
 {
     "type": "follows",
     "items": [
@@ -92,7 +93,7 @@ Endpoint: `api/friendrequests`
         }
     ]
 }
-
+```
 ## Post
 Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
 ### GET /authors/023abc45/posts/086abc57
