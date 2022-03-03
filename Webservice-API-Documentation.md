@@ -132,6 +132,7 @@ Endpoint: `api/friendrequests`
     ]
 }
 
+```
 ### POST api/friendrequests
 ##### Example request
 ```
