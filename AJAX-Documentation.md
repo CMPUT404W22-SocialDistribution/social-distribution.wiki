@@ -88,8 +88,8 @@ function fetchPosts() {
   ```
 - Method: GET
 
-## Adding a new comment to post that is visible to me, live update on both backend and frontend
-`authors/<author_id>/posts/<post_id>/comments` to add a new comment to a visible post
+## Adding a new comment to post that is visible to me
+`authors/<author_id>/posts/<post_id>/comments` to add a new comment to a visible post, live update on both backend and frontend
 ```
 $(document).ready(function ClickOnComment(){
             $(".save-comment").off('click').on('click', function(){
