@@ -10,6 +10,7 @@
 - Susan Trang
 
 ## End User Manual
+![SignIn Page](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/blob/main/docs/signin.png)
 
 ## Storyboard
 - [Squakwer Storyboard](https://github.com/CMPUT404W22-SocialDistribution/social-distribution/blob/main/docs/Squakwer%20Storyboard.pdf)
