@@ -1,7 +1,7 @@
 ## HTTP Basic Authentication
 ```
-username:
-password: 
+username: squawker
+password: cmput404
 ```
 
 ## Admin Account
