@@ -783,7 +783,7 @@ Endpoint: `api/authors/2680f90c/liked`
 ## Inbox
 Endpoint: `api/authors/<author_id>/inbox`
 ### POST
-#### Like
+### Like
 ```JSON
 {
      "item":
