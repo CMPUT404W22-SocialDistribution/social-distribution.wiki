@@ -477,92 +477,95 @@ Endpoint: `api/posts/`
 ##### Example response
 ```
 [
-    {
-        "type": "post",
-        "author_username": "test1",
-        "author_displayName": "test1",
-        "title": "friends post test1",
-        "id": "62f14c99",
-        "source": "",
-        "origin": "",
-        "description": "No description",
-        "content_type": "text/plain",
-        "content": "gesdgdf",
-        "author": "ac4fa00c",
-        "categories": [],
-        "published": "2022-02-27T15:50:39.357139-07:00",
-        "visibility": "friends",
-        "unlisted": false,
-        "author_image": "5.svg",
-        "image": "/media/62f14c99/ori_3448610_d9jaygj3yrc3c6dxbb6mnud3doftcnvx90jevwky_set-of-happy-cartoon-kids-faces.jpg"
-        "comments": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments",
-        "commentsSrc": {
-            "type": "comments",
-            "size": 1,
-            "comments": [
-                {
-                    "type": "comment",
-                    "author": {
-                        "id": "9c08d862",
-                        "type": "author",
-                        "host": "http://127.0.0.1:8000/",
-                        "displayName": "hhaa",
-                        "github": "dsfadfsfsd",
-                        "profileImage": "1.svg",
-                        "url": "http://127.0.0.1:8000/authors/9c08d862"
+    count: 2
+    posts: [    
+        {
+            "type": "post",
+            "author_username": "test1",
+            "author_displayName": "test1",
+            "title": "friends post test1",
+            "id": "62f14c99",
+            "source": "",
+            "origin": "",
+            "description": "No description",
+            "content_type": "text/plain",
+            "content": "gesdgdf",
+            "author": "ac4fa00c",
+            "categories": [],
+            "published": "2022-02-27T15:50:39.357139-07:00",
+            "visibility": "friends",
+            "unlisted": false,
+            "author_image": "5.svg",
+            "image": "/media/62f14c99/ori_3448610_d9jaygj3yrc3c6dxbb6mnud3doftcnvx90jevwky_set-of-happy-cartoon-kids-faces.jpg"
+            "comments": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments",
+            "commentsSrc": {
+                "type": "comments",
+                "size": 1,
+                "comments": [
+                    {
+                        "type": "comment",
+                        "author": {
+                            "id": "9c08d862",
+                            "type": "author",
+                            "host": "http://127.0.0.1:8000/",
+                            "displayName": "hhaa",
+                            "github": "dsfadfsfsd",
+                            "profileImage": "1.svg",
+                            "url": "http://127.0.0.1:8000/authors/9c08d862"
+                        },
+                        "author_displayName": "hhaa",
+                        "comment": null,
+                        "contentType": "text/plain",
+                        "published": "2022-03-03T12:04:57.245920-07:00",
+                        "id": "3fe59e16"
                     },
-                    "author_displayName": "hhaa",
-                    "comment": null,
-                    "contentType": "text/plain",
-                    "published": "2022-03-03T12:04:57.245920-07:00",
-                    "id": "3fe59e16"
-                },
-            ]
-        }
-    },
-    {
-        "type": "post",
-        "author_username": "test3",
-        "author_displayName": "test3",
-        "title": "test3 post",
-        "id": "f1747a2f",
-        "source": "",
-        "origin": "",
-        "description": "No description",
-        "content_type": "text/plain",
-        "content": "fggsfhsshsghhf",
-        "author": "e4e20f9c",
-        "categories": [],
-        "published": "2022-02-27T15:46:56.006193-07:00",
-        "visibility": "public",
-        "unlisted": false,
-        "author_image": "3.svg",
-        "image": null
-        "comments": "http://127.0.0.1:8000/api/authors/2c5cdb0e/posts/50a6f6dd/comments",
-        "commentsSrc": {
-            "type": "comments",
-            "size": 1,
-            "comments": [
-                {
-                    "type": "comment",
-                    "author": {
-                        "id": "9c08d862",
-                        "type": "author",
-                        "host": "http://127.0.0.1:8000/",
-                        "displayName": "hhaa",
-                        "github": "dsfadfsfsd",
-                        "profileImage": "1.svg",
-                        "url": "http://127.0.0.1:8000/authors/9c08d862"
+                ]
+            }
+        },
+        {
+            "type": "post",
+            "author_username": "test3",
+            "author_displayName": "test3",
+            "title": "test3 post",
+            "id": "f1747a2f",
+            "source": "",
+            "origin": "",
+            "description": "No description",
+            "content_type": "text/plain",
+            "content": "fggsfhsshsghhf",
+            "author": "e4e20f9c",
+            "categories": [],
+            "published": "2022-02-27T15:46:56.006193-07:00",
+            "visibility": "public",
+            "unlisted": false,
+            "author_image": "3.svg",
+            "image": null
+            "comments": "http://127.0.0.1:8000/api/authors/2c5cdb0e/posts/50a6f6dd/comments",
+            "commentsSrc": {
+                "type": "comments",
+                "size": 1,
+                "comments": [
+                    {
+                        "type": "comment",
+                        "author": {
+                            "id": "9c08d862",
+                            "type": "author",
+                            "host": "http://127.0.0.1:8000/",
+                            "displayName": "hhaa",
+                            "github": "dsfadfsfsd",
+                            "profileImage": "1.svg",
+                            "url": "http://127.0.0.1:8000/authors/9c08d862"
+                        },
+                        "author_displayName": "hhaa",
+                        "comment": "dfgdgfdgfdg",
+                        "contentType": "text/plain",
+                        "published": "2022-03-03T11:07:53.285903-07:00",
+                        "id": "acca91a7"
                     },
-                    "author_displayName": "hhaa",
-                    "comment": "dfgdgfdgfdg",
-                    "contentType": "text/plain",
-                    "published": "2022-03-03T11:07:53.285903-07:00",
-                    "id": "acca91a7"
-                },
-            ]
+                ]
+            }
         }
-    }
+    ]
 }
 ```
 
