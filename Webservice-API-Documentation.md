@@ -471,7 +471,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
 ```
 
 ## Posts
-Endpoint: `api/posts/`
+Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
 ### GET /api/posts/
 #### `200 Success`
 ##### Example response
