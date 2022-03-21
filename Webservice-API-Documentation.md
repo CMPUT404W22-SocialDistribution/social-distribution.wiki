@@ -745,7 +745,80 @@ Endpoint: `api/authors/<author_id>/posts/<post_id>/comments/<comment_id>/likes`
 ```
 
 ## Liked
-TODO
+Endpoint: `api/authors/2680f90c/liked`
 
+### GET
+#### `200 SUCCESS`
+```JSON
+{
+    "type": "liked",
+    "size": 41,
+    "items": [
+        {
+            "summary": "Dillon Allan really Likes your post",
+            "type": "Like",
+            "author": {
+                "id": "2680f90c",
+                "type": "author",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "Dillon",
+                "github": "",
+                "profileImage": "6.svg",
+                "url": null
+            },
+            "post": "e53631aa",
+            "comment": null,
+            "object": "http://127.0.0.1:8000/api/authors/2680f90c/posts/e53631aa",
+            "@context": "https://www.w3.org/ns/activitystreams"
+        }
+    ]
+}
+```
+#### `404 Not found`
+```JSON
+{
+    "detail": "Not found."
+}
+```
 ## Inbox
-TODO
+Endpoint: `api/authors/<author_id>/inbox`
+### POST
+```JSON
+{
+     "summary": "Bob Liked your comment",         
+     "author": "2680f90c",
+     "post":"b8110fb1",
+     "comment":"d34db33f" {# null for Post Likes #}
+}
+```
+#### `200 Success`
+```JSON
+{
+    "summary": "Bob Liked your comment",
+    "type": "Like",
+    "author": {
+        "id": "2680f90c",
+        "type": "author",
+        "host": "http://127.0.0.1:8000/",
+        "displayName": "Bob",
+        "github": "",
+        "profileImage": "6.svg",
+        "url": null
+    },
+    "post": "07c7ce71",
+    "comment": null,
+    "object": "http://127.0.0.1:8000/api/authors/2680f90c/posts/07c7ce71",
+    "@context": "https://www.w3.org/ns/activitystreams"
+}
+```
+#### `204 No Content` (already liked by author)
+```JSON
+{
+    "id": 11,
+    "summary": "Bob Liked your comment",
+    "type": "Like",
+    "author": "2680f90c",
+    "post": "c78c4752",
+    "comment":"d34db33f" {# null for Post Likes #}
+}
+```
