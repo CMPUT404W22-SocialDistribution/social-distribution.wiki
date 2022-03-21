@@ -785,10 +785,14 @@ Endpoint: `api/authors/<author_id>/inbox`
 ### POST
 ```JSON
 {
-     "summary": "Bob Liked your comment",         
-     "author": "2680f90c",
-     "post":"b8110fb1",
-     "comment":"d34db33f" {# null for Post Likes #}
+     "item":
+     { 
+            "type": "like", 
+            "summary": "Bob Liked your comment",         
+            "author": "2680f90c",
+            "post":"b8110fb1",
+            "comment":"d34db33f" {# null for Post Likes #}
+     }
 }
 ```
 #### `200 Success`
