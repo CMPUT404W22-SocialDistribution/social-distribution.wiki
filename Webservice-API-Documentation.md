@@ -781,7 +781,16 @@ Endpoint: `api/authors/2680f90c/liked`
 }
 ```
 ## Inbox
-Endpoint: `api/authors/<author_id>/inbox`
+Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page=10&size=5`
+### GET (Paginated: default_size = max_size = 1000)
+```JSON
+{
+    "type":"inbox",
+    "author":"",
+    "items":[]
+}
+```
+
 ### POST
 ### Like
 ```JSON
