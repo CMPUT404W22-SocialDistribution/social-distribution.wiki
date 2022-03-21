@@ -572,6 +572,7 @@ Endpoint: `api/posts/`
 Endpoint: `api/authors/<author_id>/posts/<post_id>/image`
 ### GET
 #### `200 Success` 
+**IMPORTANT:** Make sure your client is configured to follow redirects before sending a GET to this endpoint.
 The response contains the image attached to the given post.
 #### `404 Not Found`
 ```JSON
