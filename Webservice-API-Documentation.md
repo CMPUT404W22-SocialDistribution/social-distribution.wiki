@@ -672,8 +672,77 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
 }
 ```
 
-## Likes
-TODO
+## Post Likes
+Endpoint: `api/authors/<author_id>/posts/<post_id>/likes`
+### GET
+#### `200 Success` 
+```JSON
+{
+    "type": "likes",
+    "size": 29,
+    "likes": [
+        {
+            "summary": "Bob Liked your post",
+            "type": "Like",
+            "author": {
+                "id": "2680f90c",
+                "type": "author",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "Bob",
+                "github": "",
+                "profileImage": "6.svg",
+                "url": null
+            },
+            "post": "c78c4752",
+            "comment": null,
+            "object": "http://127.0.0.1:8000/api/authors/2680f90c/posts/c78c4752",
+            "@context": "https://www.w3.org/ns/activitystreams"
+        }
+    ]
+}
+```
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not found."
+}
+```
+
+## Comment Likes
+Endpoint: `api/authors/<author_id>/posts/<post_id>/comments/<comment_id>/likes`
+### GET
+#### `200 Success` 
+```JSON
+{
+    "type": "likes",
+    "size": 2,
+    "likes": [
+        {
+            "summary": "Alice Liked your comment",
+            "type": "Like",
+            "author": {
+                "id": "2680f90c",
+                "type": "author",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "Alice",
+                "github": "",
+                "profileImage": "6.svg",
+                "url": null
+            },
+            "post": "c78c4752",
+            "comment": "e63abd4c",
+            "object": "http://127.0.0.1:8000/api/authors/2680f90c/posts/c78c4752",
+            "@context": "https://www.w3.org/ns/activitystreams"
+        }        
+    ]
+}
+```
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not found."
+}
+```
 
 ## Liked
 TODO
