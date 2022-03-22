@@ -422,7 +422,15 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
             "description": "No description",
             "content_type": "text/plain",
             "content": "test content",
-            "author": "9c08d862",
+            "author": {
+                            "id": "http://127.0.0.1:8000/authors/9c08d862",
+                            "type": "author",
+                            "host": "http://127.0.0.1:8000/",
+                            "displayName": "hhaa",
+                            "github": "dsfadfsfsd",
+                            "profileImage": "1.svg",
+                            "url": "http://127.0.0.1:8000/authors/9c08d862"
+                        },
             "categories": [],
             "published": "2022-02-27T15:02:13.364663-07:00",
             "visibility": "public",
