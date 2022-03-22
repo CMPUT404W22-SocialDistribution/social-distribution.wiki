@@ -395,7 +395,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
 
 
 
-## My Posts
+## Author's Posts
 Endpoint: `api/authors/{AUTHOR_ID}/posts/`
 ### GET /api/authors/60a3c33d/posts/
 #### `200 Success`
@@ -470,7 +470,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
 }
 ```
 
-## Posts
+## Posts (local use only)
 Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
 ### GET /api/posts/
 #### `200 Success`
