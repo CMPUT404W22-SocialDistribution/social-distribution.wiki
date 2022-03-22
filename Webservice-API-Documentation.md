@@ -12,7 +12,7 @@ Endpoint: `api/authors`
     "items": [
         {
             "type": "author",
-            "id": "a3f196c9",
+            "id": "http://127.0.0.1:8000/authors/a3f196c9",
             "host": "http://127.0.0.1:8000/",
             "displayName": "display-user",
             "url": "http://127.0.0.1:8000/authors/a3f196c9",
@@ -24,7 +24,7 @@ Endpoint: `api/authors`
         },
         {
             "type": "author",
-            "id": "f499c39e",
+            "id": "http://127.0.0.1:8000/authors/f499c39e",
             "host": "http://127.0.0.1:8000/",
             "displayName": "ngocthao",
             "url": "http://127.0.0.1:8000/authors/f499c39e",
@@ -46,7 +46,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/`
 ```
 {
     "type": "author",
-    "id": "d76fdde8",
+    "id": "http://127.0.0.1:8000/authors/d76fdde8",
     "host": "http://127.0.0.1:8000/",
     "displayName": "Jun",
     "url": "http://127.0.0.1:8000/authors/d76fdde8",
@@ -77,7 +77,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/`
 ```
 {
     "type": "author",
-    "id": "d76fdde8",
+    "id": "http://127.0.0.1:8000/authors/d76fdde8",
     "host": "http://127.0.0.1:8000/",
     "displayName": "HolaClub",
     "url": "http://127.0.0.1:8000/authors/d76fdde8",
@@ -116,7 +116,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
     "followers": [
         {
             "type": "author",
-            "id": "2a07b1eb",
+            "id": "http://127.0.0.1:8000/authors/2a07b1eb",
             "host": "http://127.0.0.1:8000/",
             "displayName": "user2",
             "url": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -128,7 +128,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
         },
         {
             "type": "author",
-            "id": "3899cd65",
+            "id": "http://127.0.0.1:8000/authors/3899cd65",
             "host": "http://127.0.0.1:8000/",
             "displayName": "displayname",
             "url": "http://127.0.0.1:8000/authors/3899cd65",
@@ -142,7 +142,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
     "followings": [
         {
             "type": "author",
-            "id": "2a07b1eb",
+            "id": "http://127.0.0.1:8000/authors/2a07b1eb",
             "host": "http://127.0.0.1:8000/",
             "displayName": "user2",
             "url": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -176,7 +176,7 @@ Endpoint: `api/friendrequests`
             "type": "follow",
             "actor": {
                 "type": "author",
-                "id": "2a07b1eb",
+                "id": "http://127.0.0.1:8000/authors/2a07b1eb",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "user2",
                 "url": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -188,7 +188,7 @@ Endpoint: `api/friendrequests`
             },
             "object": {
                 "type": "author",
-                "id": "3899cd65",
+                "id": "http://127.0.0.1:8000/authors/3899cd65",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "displayname",
                 "url": "http://127.0.0.1:8000/authors/3899cd65",
@@ -204,7 +204,7 @@ Endpoint: `api/friendrequests`
             "type": "follow",
             "actor": {
                 "type": "author",
-                "id": "0e15422b",
+                "id": "http://127.0.0.1:8000/authors/0e15422b",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "user1",
                 "url": "http://127.0.0.1:8000/authors/0e15422b",
@@ -216,7 +216,7 @@ Endpoint: `api/friendrequests`
             },
             "object": {
                 "type": "author",
-                "id": "2a07b1eb",
+                "id": "http://127.0.0.1:8000/authors/2a07b1eb",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "user2",
                 "url": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -247,7 +247,7 @@ Endpoint: `api/friendrequests`
     "type": "follow",
     "actor": {
         "type": "author",
-        "id": "2a07b1eb",
+        "id": "http://127.0.0.1:8000/authors/2a07b1eb",
         "host": "http://127.0.0.1:8000/",
         "displayName": "user2",
         "url": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -259,7 +259,7 @@ Endpoint: `api/friendrequests`
     },
     "object": {
         "type": "author",
-        "id": "0e15422b",
+        "id": "http://127.0.0.1:8000/authors/0e15422b",
         "host": "http://127.0.0.1:8000/",
         "displayName": "user1",
         "url": "http://127.0.0.1:8000/authors/0e15422b",
@@ -283,13 +283,21 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
     "author_username": "test2",
     "author_displayName": "test2 user",
     "title": "test post",
-    "id": "87ba4ea1",
+    "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/",
     "source": "",
     "origin": "",
     "description": "No description",
     "content_type": "text/plain",
     "content": "hello",
-    "author": "60a3c33d",
+    "author":  {
+                    "id": "http://127.0.0.1:8000/authors/9c08d862",
+                    "type": "author",
+                    "host": "http://127.0.0.1:8000/",
+                    "displayName": "hhaa",
+                    "github": "dsfadfsfsd",
+                    "profileImage": "1.svg",
+                    "url": "http://127.0.0.1:8000/authors/9c08d862"
+    },
     "categories": [],
     "published": "2022-02-27T13:48:52.379749-07:00",
     "visibility": "friends",
@@ -304,7 +312,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
             {
                 "type": "comment",
                 "author": {
-                    "id": "9c08d862",
+                    "id": "http://127.0.0.1:8000/authors/9c08d862",
                     "type": "author",
                     "host": "http://127.0.0.1:8000/",
                     "displayName": "hhaa",
@@ -316,12 +324,12 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
                 "comment": null,
                 "contentType": "text/plain",
                 "published": "2022-03-03T12:04:57.245920-07:00",
-                "id": "3fe59e16"
+                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16"
             },
             {
                 "type": "comment",
                 "author": {
-                    "id": "9c08d862",
+                    "id": "http://127.0.0.1:8000/authors/9c08d862",
                     "type": "author",
                     "host": "http://127.0.0.1:8000/",
                     "displayName": "hhaa",
@@ -333,7 +341,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
                 "comment": "hello",
                 "contentType": "text/plain",
                 "published": "2022-03-03T01:14:05.095364-07:00",
-                "id": "f091d2b9"
+                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/f091d2b9"
             }
         ]
     }
@@ -402,21 +410,19 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
 ##### Example response
 ```
 {
-    "current user": "test2",
-    "author": "test2 user",
     "posts": [
         {
             "type": "post",
             "author_username": "test2",
             "author_displayName": "test2",
             "title": "test post",
-            "id": "556000d6",
+            "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/",
             "source": "",
             "origin": "",
             "description": "No description",
             "content_type": "text/plain",
             "content": "test content",
-            "author": "60a3c33d",
+            "author": "9c08d862",
             "categories": [],
             "published": "2022-02-27T15:02:13.364663-07:00",
             "visibility": "public",
@@ -431,7 +437,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
                     {
                         "type": "comment",
                         "author": {
-                            "id": "9c08d862",
+                            "id": "http://127.0.0.1:8000/authors/9c08d862",
                             "type": "author",
                             "host": "http://127.0.0.1:8000/",
                             "displayName": "hhaa",
@@ -443,7 +449,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
                         "comment": null,
                         "contentType": "text/plain",
                         "published": "2022-03-03T12:04:57.245920-07:00",
-                        "id": "3fe59e16"
+                        "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16"
                     },
                 ]
             }
@@ -505,7 +511,7 @@ Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
                     {
                         "type": "comment",
                         "author": {
-                            "id": "9c08d862",
+                            "id": "http://127.0.0.1:8000/authors/9c08d862/9c08d862",
                             "type": "author",
                             "host": "http://127.0.0.1:8000/",
                             "displayName": "hhaa",
@@ -517,7 +523,7 @@ Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
                         "comment": null,
                         "contentType": "text/plain",
                         "published": "2022-03-03T12:04:57.245920-07:00",
-                        "id": "3fe59e16"
+                        "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16"
                     },
                 ]
             }
@@ -527,12 +533,12 @@ Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
             "author_username": "test3",
             "author_displayName": "test3",
             "title": "test3 post",
-            "id": "f1747a2f",
+            "id": "http://127.0.0.1:8000/api/authors/2c5cdb0e/posts/f1747a2f",
             "source": "",
             "origin": "",
             "description": "No description",
             "content_type": "text/plain",
-            "content": "fggsfhsshsghhf",
+            "content": "this is a test post",
             "author": "e4e20f9c",
             "categories": [],
             "published": "2022-02-27T15:46:56.006193-07:00",
@@ -548,7 +554,7 @@ Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
                     {
                         "type": "comment",
                         "author": {
-                            "id": "9c08d862",
+                            "id": "http://127.0.0.1:8000/authors/9c08d862",
                             "type": "author",
                             "host": "http://127.0.0.1:8000/",
                             "displayName": "hhaa",
@@ -557,10 +563,10 @@ Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
                             "url": "http://127.0.0.1:8000/authors/9c08d862"
                         },
                         "author_displayName": "hhaa",
-                        "comment": "dfgdgfdgfdg",
+                        "comment": "this is a test comment",
                         "contentType": "text/plain",
                         "published": "2022-03-03T11:07:53.285903-07:00",
-                        "id": "acca91a7"
+                        "id": "http://127.0.0.1:8000/api/authors/2c5cdb0e/posts/50a6f6dd/comments/acca91a7"
                     },
                 ]
             }
@@ -593,12 +599,13 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
 {
     "type": "comments",
     "size": 7,
-    "post": "c69f85a7",
+    "post": "http://127.0.0.1:8000/authors/9c08d862/posts/c69f85a7",
+    "id": "http://127.0.0.1:8000/authors/9c08d862/posts/c69f85a7/comments",
     "comments": [
         {
             "type": "comment",
             "author": {
-                "id": "996feb58",
+                "id": "http://127.0.0.1:8000/authors/996feb58",
                 "type": "author",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "Dillon",
@@ -610,12 +617,12 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
             "comment": "scary meme 😬",
             "contentType": "text/plain",
             "published": "2022-03-02T18:51:11.709545-07:00",
-            "id": "5987ee96"
+            "id": "http://127.0.0.1:8000/authors/9c08d862/posts/c69f85a7/comments/5987ee96"
         },
         {
             "type": "comment",
             "author": {
-                "id": "9c08d862",
+                "id": "http://127.0.0.1:8000/authors/9c08d862",
                 "type": "author",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "hhaa",
@@ -626,7 +633,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
             "comment": "hello",
             "contentType": "text/plain",
             "published": "2022-03-03T01:30:12.336292-07:00",
-            "id": "dfaaf03d"
+            "id": "http://127.0.0.1:8000/authors/9c08d862/posts/c69f85a7/comments/dfaaf03d"
         },
     ]
 }
@@ -651,7 +658,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}/comments`
 {
     "type": "comment",
     "author": {
-        "id": "9c08d862",
+        "id": "http://127.0.0.1:8000/authors/9c08d862",
         "type": "author",
         "host": "http://127.0.0.1:8000/",
         "displayName": "hhaa",
@@ -688,7 +695,7 @@ Endpoint: `api/authors/<author_id>/posts/<post_id>/likes`
             "summary": "Bob Liked your post",
             "type": "Like",
             "author": {
-                "id": "2680f90c",
+                "id": "http://127.0.0.1:8000/authors/2680f90c",
                 "type": "author",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "Bob",
@@ -724,7 +731,7 @@ Endpoint: `api/authors/<author_id>/posts/<post_id>/comments/<comment_id>/likes`
             "summary": "Alice Liked your comment",
             "type": "Like",
             "author": {
-                "id": "2680f90c",
+                "id": "http://127.0.0.1:8000/authors/2680f90c",
                 "type": "author",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "Alice",
@@ -761,7 +768,7 @@ Endpoint: `api/authors/2680f90c/liked`
             "summary": "Dillon Allan really Likes your post",
             "type": "Like",
             "author": {
-                "id": "2680f90c",
+                "id": "http://127.0.0.1:8000/authors/2680f90c",
                 "type": "author",
                 "host": "http://127.0.0.1:8000/",
                 "displayName": "Dillon",
@@ -814,7 +821,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     "summary": "Bob Liked your comment",
     "type": "Like",
     "author": {
-        "id": "2680f90c",
+        "id": "http://127.0.0.1:8000/authors/2680f90c",
         "type": "author",
         "host": "http://127.0.0.1:8000/",
         "displayName": "Bob",
