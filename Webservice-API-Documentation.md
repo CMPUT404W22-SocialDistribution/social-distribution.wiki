@@ -830,15 +830,15 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
      "item":
      { 
             "type": "post", 
-            "id": "http://127.0.0.1:8000/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8/posts/8114d812-89a5-472b-81ab-dca3ce25c4e4",    {# post ID #}      
+            "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278/posts/9fe2945e-4c23-49f4-a618-2cd831885461",  
             "author": {
-                "id": "http://127.0.0.1:8000/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8",
+                "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
                 "type": "author",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "nguyen",
+                "host": "https://squawker-dev.herokuapp.com/",
+                "displayName": "Westlife",
                 "github": "",
-                "profileImage": "5.svg",
-                "url": "http://127.0.0.1:8000/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8"
+                "profileImage": "https://squawker-dev.herokuapp.com/static/img/6.svg",
+                "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278"
             }
             
      }
