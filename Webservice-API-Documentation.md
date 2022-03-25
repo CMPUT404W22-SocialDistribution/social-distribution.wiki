@@ -830,7 +830,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
      "item":
      { 
             "type": "post", 
-            "id": "http://127.0.0.1:8000/api/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8/posts/8114d812-89a5-472b-81ab-dca3ce25c4e4",    {# post ID #}      
+            "id": "http://127.0.0.1:8000/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8/posts/8114d812-89a5-472b-81ab-dca3ce25c4e4",    {# post ID #}      
             "author": {
                 "id": "http://127.0.0.1:8000/authors/261449b0-b12b-46c3-b29e-7b29f7d33ad8",
                 "type": "author",
