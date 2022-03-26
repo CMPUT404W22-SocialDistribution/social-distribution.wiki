@@ -484,7 +484,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
 }
 ```
 
-## Posts (local use only)
+## Posts (internal use only)
 Endpoint: `api/posts/` or using pagination `api/posts/?page=1`
 ### GET /api/posts/
 #### `200 Success`
