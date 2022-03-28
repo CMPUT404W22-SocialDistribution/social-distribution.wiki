@@ -844,6 +844,24 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
      }
 }
 ```
+
+### Comment
+```JSON
+{
+     "item": {
+        "type":"comment",
+        "post": "http://127.0.0.1:8000/authors/0a80d0f8-a5c7-4704-9c91-e10277388e74/posts/7da5c89c-98fc-49f2-815a-13b2cbe40e54",
+        "author": {
+            "id": "http://127.0.0.1:8000/api/authors/0a80d0f8-a5c7-4704-9c91-e10277388e74",
+            "host": "http://127.0.0.1:8000/",
+            "displayName": "user1",
+            "github": "github.com",
+            "profileImage": "3.svg"},
+        "comment": "HELLO WORLD"
+    }
+
+}
+```
 #### `200 Success`
 ```JSON
 {
