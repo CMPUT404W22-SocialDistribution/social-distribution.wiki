@@ -817,9 +817,16 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
      { 
             "type": "like", 
             "summary": "Bob Liked your comment",         
-            "author": "2680f90c",
-            "post":"b8110fb1",
-            "comment":"d34db33f" {# null for Post Likes #}
+            "author": {
+                "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
+                "type": "author",
+                "host": "https://squawker-dev.herokuapp.com/",
+                "displayName": "Westlife",
+                "github": "",
+                "profileImage": "https://squawker-dev.herokuapp.com/static/img/6.svg",
+                "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278"
+            }
+            "object": "https://squawker-dev.herokuapp.com/api/authors/3ec26112-ec38-406b-bad0-60585e28f441/posts/185f2128-98ff-45a6-b4b4-c122d535f3ae/comments/f18bce11-3aa8-41cd-851a-9e9d9d14dd55"
      }
 }
 ```
@@ -839,8 +846,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
                 "github": "",
                 "profileImage": "https://squawker-dev.herokuapp.com/static/img/6.svg",
                 "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278"
-            }
-            
+            }            
      }
 }
 ```
@@ -874,7 +880,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
         "displayName": "Bob",
         "github": "",
         "profileImage": "6.svg",
-        "url": null
+        "url": "http://127.0.0.1:8000/api/authors/2680f90c"
     },
     "post": "07c7ce71",
     "comment": null,
@@ -885,11 +891,6 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
 #### `204 No Content` (already liked by author)
 ```JSON
 {
-    "id": 11,
-    "summary": "Bob Liked your comment",
-    "type": "Like",
-    "author": "2680f90c",
-    "post": "c78c4752",
-    "comment":"d34db33f" {# null for Post Likes #}
+    "detail": "The author already like this object."
 }
 ```
