@@ -868,7 +868,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
 
 }
 ```
-#### `200 Success`
+#### `201 Created`
 ```JSON
 {
     "summary": "Bob Liked your comment",
@@ -888,7 +888,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     "@context": "https://www.w3.org/ns/activitystreams"
 }
 ```
-#### `204 No Content` (already liked by author)
+#### `200 Success` (already liked by author)
 ```JSON
 {
     "detail": "The author already like this object."
