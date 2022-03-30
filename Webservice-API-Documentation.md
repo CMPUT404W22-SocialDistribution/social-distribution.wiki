@@ -765,8 +765,8 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     
 
 }
-##### Example response
 ```
+##### Example response
 #### `201 Created`
 ```JSON
 {
