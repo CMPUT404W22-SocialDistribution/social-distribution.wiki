@@ -105,15 +105,15 @@ Endpoint: `api/authors/{AUTHOR_ID}/`
 ```
 
 
-## Friends
-Endpoint: `api/authors/{AUTHOR_ID}/friends`
-### GET api/authors/0e15422b/friends
+## Followers
+Endpoint: `api/authors/{AUTHOR_ID}/followers`
+### GET api/authors/0e15422b/followers
 #### `200 Success`
 ##### Example response
 ```
 {
-    "type": "friends",
-    "followers": [
+    "type": "followers",
+    "items": [
         {
             "type": "author",
             "id": "http://127.0.0.1:8000/authors/2a07b1eb",
@@ -138,20 +138,6 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
             "email": null,
             "about": ""
         }
-    ],
-    "followings": [
-        {
-            "type": "author",
-            "id": "http://127.0.0.1:8000/authors/2a07b1eb",
-            "host": "http://127.0.0.1:8000/",
-            "displayName": "user2",
-            "url": "http://127.0.0.1:8000/authors/2a07b1eb",
-            "github": "",
-            "profileImage": "1.svg",
-            "birthday": null,
-            "email": null,
-            "about": null
-        }
     ]
 }
 ```
@@ -159,116 +145,6 @@ Endpoint: `api/authors/{AUTHOR_ID}/friends`
 ```JSON
 {
   "detail": "Not Found!"
-}
-```
-
-## Friend Requests
-Endpoint: `api/friendrequests`
-### GET api/friendrequests
-#### `200 Success`
-##### Example response
-```
-{
-    "type": "follows",
-    "items": [
-        {
-            "id": 1,
-            "type": "follow",
-            "actor": {
-                "type": "author",
-                "id": "http://127.0.0.1:8000/authors/2a07b1eb",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "user2",
-                "url": "http://127.0.0.1:8000/authors/2a07b1eb",
-                "github": "",
-                "profileImage": "1.svg",
-                "birthday": null,
-                "email": null,
-                "about": null
-            },
-            "object": {
-                "type": "author",
-                "id": "http://127.0.0.1:8000/authors/3899cd65",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "displayname",
-                "url": "http://127.0.0.1:8000/authors/3899cd65",
-                "github": "hellosusan",
-                "profileImage": "2.svg",
-                "birthday": null,
-                "email": null,
-                "about": ""
-            }
-        },
-        {
-            "id": 2,
-            "type": "follow",
-            "actor": {
-                "type": "author",
-                "id": "http://127.0.0.1:8000/authors/0e15422b",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "user1",
-                "url": "http://127.0.0.1:8000/authors/0e15422b",
-                "github": "",
-                "profileImage": "3.svg",
-                "birthday": null,
-                "email": null,
-                "about": null
-            },
-            "object": {
-                "type": "author",
-                "id": "http://127.0.0.1:8000/authors/2a07b1eb",
-                "host": "http://127.0.0.1:8000/",
-                "displayName": "user2",
-                "url": "http://127.0.0.1:8000/authors/2a07b1eb",
-                "github": "",
-                "profileImage": "1.svg",
-                "birthday": null,
-                "email": null,
-                "about": null
-            }
-        }
-    ]
-}
-```
-
-### POST api/friendrequests
-##### Example request
-```
-{
-    "actor": "2a07b1eb",
-    "object": "0e15422b"
-}
-```
-#### `200 Success`
-##### Example response
-```
-{
-    "id": 3,
-    "type": "follow",
-    "actor": {
-        "type": "author",
-        "id": "http://127.0.0.1:8000/authors/2a07b1eb",
-        "host": "http://127.0.0.1:8000/",
-        "displayName": "user2",
-        "url": "http://127.0.0.1:8000/authors/2a07b1eb",
-        "github": "",
-        "profileImage": "1.svg",
-        "birthday": null,
-        "email": null,
-        "about": null
-    },
-    "object": {
-        "type": "author",
-        "id": "http://127.0.0.1:8000/authors/0e15422b",
-        "host": "http://127.0.0.1:8000/",
-        "displayName": "user1",
-        "url": "http://127.0.0.1:8000/authors/0e15422b",
-        "github": "",
-        "profileImage": "3.svg",
-        "birthday": null,
-        "email": null,
-        "about": null
-    }
 }
 ```
 
@@ -834,14 +710,11 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     "actor": {
         "type": "author",
         "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
-        "host": ""https://squawker-dev.herokuapp.com/",
+        "host": "https://squawker-dev.herokuapp.com/",
         "displayName": "user2",
         "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
         "github": "",
-        "profileImage": "1.svg",
-        "birthday": null,
-        "email": null,
-        "about": null
+        "profileImage": "1.svg"
     },
     "object": {
         "type": "author",
@@ -850,10 +723,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
         "displayName": "user1",
         "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1271",
         "github": "",
-        "profileImage": "3.svg",
-        "birthday": null,
-        "email": null,
-        "about": null
+        "profileImage": "3.svg"
     }
 }
 ```
