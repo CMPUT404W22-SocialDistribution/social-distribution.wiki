@@ -813,21 +813,18 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
 ### Like
 ```JSON
 {
-     "item":
-     { 
-            "type": "like", 
-            "summary": "Bob Liked your comment",         
-            "author": {
-                "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
-                "type": "author",
-                "host": "https://squawker-dev.herokuapp.com/",
-                "displayName": "Westlife",
-                "github": "",
-                "profileImage": "https://squawker-dev.herokuapp.com/static/img/6.svg",
-                "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278"
-            }
-            "object": "https://squawker-dev.herokuapp.com/api/authors/3ec26112-ec38-406b-bad0-60585e28f441/posts/185f2128-98ff-45a6-b4b4-c122d535f3ae/comments/f18bce11-3aa8-41cd-851a-9e9d9d14dd55"
-     }
+    "type": "like", 
+    "summary": "Bob Liked your comment",         
+    "author": {
+        "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
+        "type": "author",
+        "host": "https://squawker-dev.herokuapp.com/",
+        "displayName": "Westlife",
+        "github": "",
+        "profileImage": "https://squawker-dev.herokuapp.com/static/img/6.svg",
+        "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278"
+    }
+    "object": "https://squawker-dev.herokuapp.com/api/authors/3ec26112-ec38-406b-bad0-60585e28f441/posts/185f2128-98ff-45a6-b4b4-c122d535f3ae/comments/f18bce11-3aa8-41cd-851a-9e9d9d14dd55"
 }
 ```
 
