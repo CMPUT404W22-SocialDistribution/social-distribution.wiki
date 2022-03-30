@@ -827,6 +827,36 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     "object": "https://squawker-dev.herokuapp.com/api/authors/3ec26112-ec38-406b-bad0-60585e28f441/posts/185f2128-98ff-45a6-b4b4-c122d535f3ae/comments/f18bce11-3aa8-41cd-851a-9e9d9d14dd55"
 }
 ```
+### Follow
+```JSON
+{
+    "type": "follow",
+    "actor": {
+        "type": "author",
+        "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
+        "host": ""https://squawker-dev.herokuapp.com/",
+        "displayName": "user2",
+        "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
+        "github": "",
+        "profileImage": "1.svg",
+        "birthday": null,
+        "email": null,
+        "about": null
+    },
+    "object": {
+        "type": "author",
+        "id": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1271",
+        "host": "https://squawker-dev.herokuapp.com/",
+        "displayName": "user1",
+        "url": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1271",
+        "github": "",
+        "profileImage": "3.svg",
+        "birthday": null,
+        "email": null,
+        "about": null
+    }
+}
+```
 
 ### Post
 ```JSON
