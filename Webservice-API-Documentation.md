@@ -680,12 +680,13 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
 ```JSON
 {
     "type":"inbox",
-    "author":"",
-    "items":[]
+    "author": "https://squawker-dev.herokuapp.com/authors/a02a6a77-7722-487f-8abf-14edbb5d1278",
+    "items": []
 }
 ```
 
 ### POST
+##### Example request
 ### Like
 ```JSON
 {
@@ -764,6 +765,7 @@ Endpoint: `api/authors/<author_id>/inbox` or `api/authors/<author_id>/inbox/page
     
 
 }
+##### Example response
 ```
 #### `201 Created`
 ```JSON
