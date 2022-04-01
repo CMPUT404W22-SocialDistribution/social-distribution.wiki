@@ -179,7 +179,8 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
     "visibility": "friends",
     "unlisted": true,
     "author_image": "0.svg",
-    "image": "/media/87ba4ea1/ori_3448610_d9jaygj3yrc3c6dxbb6mnud3doftcnvx90jevwky_set-of-happy-cartoon-kids-faces.jpg"
+    "image": "/media/87ba4ea1/ori_3448610_d9jaygj3yrc3c6dxbb6mnud3doftcnvx90jevwky_set-of-happy-cartoon-kids-faces.jpg",
+    "num_likes": 0,
     "comments": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments",
     "commentsSrc": {
         "type": "comments",
@@ -200,7 +201,8 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
                 "comment": null,
                 "contentType": "text/plain",
                 "published": "2022-03-03T12:04:57.245920-07:00",
-                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16"
+                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16",
+                "num_likes": 0
             },
             {
                 "type": "comment",
@@ -217,7 +219,8 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
                 "comment": "hello",
                 "contentType": "text/plain",
                 "published": "2022-03-03T01:14:05.095364-07:00",
-                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/f091d2b9"
+                "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/f091d2b9",
+                "num_likes": 0
             }
         ]
     }
@@ -312,7 +315,8 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
             "visibility": "public",
             "unlisted": false,
             "author_image": "0.svg",
-            "image": null
+            "image": null,
+            "num_likes": 0,
             "comments": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments",
             "commentsSrc": {
                 "type": "comments",
@@ -333,7 +337,8 @@ Endpoint: `api/authors/{AUTHOR_ID}/posts/`
                         "comment": null,
                         "contentType": "text/plain",
                         "published": "2022-03-03T12:04:57.245920-07:00",
-                        "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16"
+                        "id": "http://127.0.0.1:8000/api/authors/9c08d862/posts/bf7c3628/comments/3fe59e16",
+                        "num_likes": 0
                     },
                 ]
             }
