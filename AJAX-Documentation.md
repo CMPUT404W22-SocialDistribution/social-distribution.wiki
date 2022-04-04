@@ -136,9 +136,9 @@ $(document).ready(function ClickOnComment(){
 ```
 - Method: POST
 
-## Pulling remote followers, followings and friends to friend view for an author.
+## Pulling remote followers, followings and friends.
 
-  `authors/{AUTHOR_ID}/friends`
+  `authors/{AUTHOR_ID}/friends` to get the json response of all the remote followers, followings and friends of the logged-in user for displaying on the friends view
 
 ```
 function fetchRemoteFriends(){
@@ -208,3 +208,25 @@ function fetchRemoteFriends(){
         });
     }
 ```
+- Method: GET
+
+  `/` to get the numbers of remote followers, followings and friends of the logged-in user, then display the total number (both local and remote) of followers, followings and friends on homepage
+
+```
+function fetchRemoteFriends(){
+        $.ajax({
+            type: 'GET',
+            url: "{% url 'author_manager:remotefriends_api' user.author.id %}",
+            dataType: 'json',
+            success: (data, status) => {
+                num_rfollowings += data.followings.length;
+                num_rfollowers +=  data.followers.length;
+                num_rfriends += data.friends.length;
+            },
+            error: (error) => {
+                console.log(error);
+            }
+        });
+    }
+```
+- Method: GET
