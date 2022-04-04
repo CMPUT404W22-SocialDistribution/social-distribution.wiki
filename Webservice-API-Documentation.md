@@ -104,7 +104,6 @@ Endpoint: `api/authors/{AUTHOR_ID}/`
 }
 ```
 
-
 ## Followers
 Endpoint: `api/authors/{AUTHOR_ID}/followers`
 ### GET api/authors/0e15422b/followers
