@@ -135,3 +135,76 @@ $(document).ready(function ClickOnComment(){
         })
 ```
 - Method: POST
+
+## Pulling remote followers, followings and friends to friend view for an author.
+
+  `authors/{AUTHOR_ID}/friends`
+
+```
+function fetchRemoteFriends(){
+        $.ajax({
+            type: 'GET',
+            url: "{% url 'author_manager:remotefriends_api' user.author.id %}",
+            dataType: 'json',
+            success: (data, status) => {
+                const no_following = `<h5 class="form-text" style="font-size: 16px">Haven't had any followings yet !</h5>`
+                const no_follower = `<h5 class="form-text" style="font-size: 16px">Haven't had any followers yet !</h5>`
+                const no_friend = `<h5 class="form-text" style="font-size: 16px">Haven't had any friends yet !</h5>`
+                
+                //remote followings:
+                followingsHtml = document.getElementById("remote_followings");
+                document.getElementById("remote_fetching").remove();
+                if (document.getElementById("local_following") == null && data.followings.length == 0){
+                    followingsHtml.innerHTML += no_following
+                }
+                else {
+                    let remoteFollowingCardsHtml = '';
+                    data.followings.map(following => {
+                        if (following.profileImage == 'null'){
+                            following.profileImage = '/static/img/profile_picture.png'
+                        }
+                        remoteFollowingCardsHtml += createFollowingCard(following);
+                    });
+                    followingsHtml.innerHTML += remoteFollowingCardsHtml;
+                }
+
+                //remote followers:
+                followersHtml = document.getElementById("remote_followers");
+                document.getElementById("remote_fetching").remove();
+                if (document.getElementById("local_follower") == null && data.followers.length == 0){
+                    followersHtml.innerHTML += no_follower
+                }
+                else{
+                    let remoteFollowerCardsHtml = '';
+                    data.followers.map(follower => {
+                        if (follower.profileImage == 'null'){
+                            follower.profileImage = '/static/img/profile_picture.png'
+                        }
+                        remoteFollowerCardsHtml += createFollowerFriendCard(follower);
+                    });
+                    followersHtml.innerHTML += remoteFollowerCardsHtml;
+                }
+
+                //remote friends:
+                friendsHtml = document.getElementById("remote_friends");
+                document.getElementById("remote_fetching").remove();
+                if (document.getElementById("local_friend") == null && data.friends.length == 0){
+                    friendsHtml.innerHTML += no_friend
+                }
+                else{
+                    let remoteFriendCardsHtml = '';
+                    data.friends.map(friend => {
+                        if (friend.profileImage == 'null'){
+                            friend.profileImage = '/static/img/profile_picture.png'
+                        }
+                        remoteFriendCardsHtml += createFollowerFriendCard(friend);
+                    });
+                    friendsHtml.innerHTML += remoteFriendCardsHtml;   
+                }
+            },
+            error: (error) => {
+                console.log(error);
+            }
+        });
+    }
+```
