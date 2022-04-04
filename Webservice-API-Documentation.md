@@ -147,6 +147,7 @@ Endpoint: `api/authors/{AUTHOR_ID}/followers`
 }
 ```
 
+
 Endpoint: `api/authors/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
 ### GET api/authors/0e15422b/followers/086abc57
 ##### Example response
