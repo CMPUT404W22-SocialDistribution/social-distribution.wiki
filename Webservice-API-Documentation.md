@@ -148,6 +148,41 @@ Endpoint: `api/authors/{AUTHOR_ID}/followers`
 }
 ```
 
+Endpoint: `api/authors/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}`
+### GET api/authors/0e15422b/followers/086abc57
+##### Example response
+
+#### `200 Success`
+```JSON
+{
+  "message": "Is follower"
+}
+```
+
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
+
+### DELETE api/authors/0e15422b/followers/086abc57
+##### Example response
+
+#### `200 Success`
+```JSON
+{
+  "message": "Success to unfriend/unfollow"
+}
+```
+
+#### `404 Not Found`
+```JSON
+{
+  "detail": "Not Found!"
+}
+```
+
 ## Post
 Endpoint: `api/authors/{AUTHOR_ID}/posts/{POST_ID}`
 ### GET /authors/023abc45/posts/086abc57
